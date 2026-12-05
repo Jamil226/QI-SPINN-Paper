@@ -1,0 +1,55 @@
+
+TITLE-ABS-KEY (
+    (
+        "physics-informed neural network*" OR
+        "physics informed neural network*" OR
+        "physics-informed deep learning" OR
+        "physics-informed machine learning" OR
+        "physics-constrained neural network*" OR
+        "stability-preserving neural network*" OR
+        "stability-preserving PINN*" OR
+        "SP-PINN" OR
+        "Hamiltonian neural network*" OR
+        "port-Hamiltonian neural network*" OR
+        "Lagrangian neural network*" OR
+        "energy-preserving neural network*" OR
+        "energy-conserving neural network*" OR
+        "structure-preserving neural network*" OR
+        "symplectic neural network*" OR
+        "neural ordinary differential equation*" OR
+        "neural ODE*"
+    )
+    AND
+    (
+        "Lyapunov stability" OR
+        "Lyapunov function*" OR
+        "stability preservation" OR
+        "stability constraint*" OR
+        "energy conservation" OR
+        "energy preservation" OR
+        "energy dissipation" OR
+        "energy balance" OR
+        "energy consistency" OR
+        "energy drift" OR
+        "artificial damping" OR
+        "passivity" OR
+        "nonlinear dynamical system*" OR
+        "nonlinear oscillator*" OR
+        "conservative system*" OR
+        "dissipative system*" OR
+        "Hamiltonian system*" OR
+        "port-Hamiltonian system*" OR
+        "long-term prediction" OR
+        "long-horizon prediction" OR
+        "transient stability" OR
+        "power system dynamics" OR
+        "rotor angle stability"
+    )
+)
+AND PUBYEAR > 2015
+AND PUBYEAR < 2027
+AND (
+    LIMIT-TO ( DOCTYPE, "ar" ) OR
+    LIMIT-TO ( DOCTYPE, "cp" )
+)
+AND LIMIT-TO ( LANGUAGE, "English" )
