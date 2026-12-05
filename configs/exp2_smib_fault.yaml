@@ -1,0 +1,25 @@
+suite: exp2_smib_fault
+out_root: experiment2/results/raw/exp2_smib_fault
+seeds: [0, 1, 2]
+match_params_to: M01
+base:
+  run: {precision: float64, device: cuda}
+  training: {n_col: 1500, n_stab: 1500, adam_iters: 10000, lr: 1.0e-3, lbfgs_iters: 500, log_every: 100}
+  loss: {physics: 1.0, initial_condition: 10.0, energy: 0.0, stability: 0.0, stability_alpha: 0.0}
+  reference: {method: DOP853, rtol: 1.0e-10, atol: 1.0e-12}
+  evaluation: {dt: 0.002, stability_condition: energy_nonincreasing, viol_tol_rel: 1e-6}
+  model: {width: 64, depth: 4, activation: tanh}
+benchmarks:
+  smib_kundur_fault:
+    name: smib
+    kwargs: {M: 0.018568, D: 0.0, P_m: 0.9, P_pre: 2.09, P_fault: 0.65, P_post: 1.67, t_fault: 0.2, t_clear: 0.35}
+    x0: [0.445253, 0.0]
+    switch_points: [0.2, 0.35]
+    train_window: [0.0, 3.0]
+    eval_windows: {interp: [0.0, 3.0], extrap: [3.0, 6.0]}
+    override: {evaluation: {stability_condition: none}}
+models:
+  M01:       {arch: direct_v1, features: identity}
+  M03:       {arch: direct_v1, features: fourier_fixed, feature_kw: {n_freq: 8}}
+  M10:       {arch: direct_v1, features: qi, feature_kw: {n_quantum: 8}, override: {loss: {energy: 1.0}}}
+  M10_v2_pw: {arch: piecewise_v2, features: qi_v2, switch_times: [0.2, 0.35], depth: 3, feature_kw: {n_quantum: 8, lam_min: 0.5, lam_max: 20.0}, override: {loss: {energy: 0.1}}}

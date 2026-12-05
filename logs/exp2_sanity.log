@@ -1,0 +1,72 @@
+GPU verified: NVIDIA RTX 5000 Ada Generation
+4 runs -> <REPO_ROOT>/experiment2/results/raw/exp2_smib_fault
+  exp2_smib_fault__smib_kundur_fault__M01__s0__58a311cd width 64
+  exp2_smib_fault__smib_kundur_fault__M03__s0__01b9214d width 61
+  exp2_smib_fault__smib_kundur_fault__M10__s0__60bb6926 width 61
+  exp2_smib_fault__smib_kundur_fault__M10_v2_pw__s0__c4e1f4ff width 40
+completed exp2_smib_fault__smib_kundur_fault__M01__s0__58a311cd 103.2s 
+completed exp2_smib_fault__smib_kundur_fault__M03__s0__01b9214d 103.4s 
+completed exp2_smib_fault__smib_kundur_fault__M10__s0__60bb6926 225.9s 
+completed exp2_smib_fault__smib_kundur_fault__M10_v2_pw__s0__c4e1f4ff 338.7s 
+{'completed': 4}
+GPU verified: NVIDIA RTX 5000 Ada Generation
+5 runs -> <REPO_ROOT>/experiment2/results/raw/exp2_track1
+  exp2_track1__ho_heavily_damped__M01__s0__652c7595 width 64
+  exp2_track1__ho_heavily_damped__M03__s0__38f1ca92 width 61
+  exp2_track1__ho_heavily_damped__C_fourier__s0__b9a9091d width 61
+  exp2_track1__ho_heavily_damped__M10__s0__a76540f4 width 61
+  exp2_track1__ho_heavily_damped__M10_v2__s0__c6ec9859 width 60
+completed exp2_track1__ho_heavily_damped__M03__s0__38f1ca92 140.4s 
+completed exp2_track1__ho_heavily_damped__M01__s0__652c7595 140.6s 
+completed exp2_track1__ho_heavily_damped__C_fourier__s0__b9a9091d 140.7s 
+completed exp2_track1__ho_heavily_damped__M10_v2__s0__c6ec9859 193.8s 
+completed exp2_track1__ho_heavily_damped__M10__s0__a76540f4 232.1s 
+{'completed': 5}
+GPU verified: NVIDIA RTX 5000 Ada Generation
+15 runs -> <REPO_ROOT>/experiment2/results/raw/exp2_track2
+  exp2_track2__ho_conservative__M06_phnn__s0__394de5a4 width 45
+  exp2_track2__ho_conservative__M09_int__s0__2ed3bc92 width 48
+  exp2_track2__ho_conservative__C_fourier_int__s0__6008085b width 44
+  exp2_track2__ho_conservative__M10_int__s0__f5aa9855 width 43
+  exp2_track2__ho_conservative__M10_int_v2__s0__f3acb9f9 width 43
+  exp2_track2__duffing_damped__M06_phnn__s0__cd20a38c width 45
+  exp2_track2__duffing_damped__M09_int__s0__31bd24e2 width 48
+  exp2_track2__duffing_damped__C_fourier_int__s0__2a60303d width 44
+  exp2_track2__duffing_damped__M10_int__s0__9e7b93da width 44
+  exp2_track2__duffing_damped__M10_int_v2__s0__9164b1a8 width 44
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+completed exp2_track2__duffing_damped__M09_int__s0__31bd24e2 87.4s 
+completed exp2_track2__duffing_damped__C_fourier_int__s0__2a60303d 89.2s 
+completed exp2_track2__ho_conservative__M09_int__s0__2ed3bc92 89.6s 
+completed exp2_track2__ho_conservative__C_fourier_int__s0__6008085b 91.6s 
+completed exp2_track2__duffing_damped__M06_phnn__s0__cd20a38c 95.5s 
+completed exp2_track2__ho_conservative__M06_phnn__s0__394de5a4 114.4s 
+completed exp2_track2__duffing_damped__M10_int_v2__s0__9164b1a8 121.7s 
+completed exp2_track2__ho_conservative__M10_int_v2__s0__f3acb9f9 133.2s 
+completed exp2_track2__duffing_driven__M09_int__s0__f81932c2 86.1s 
+completed exp2_track2__duffing_driven__C_fourier_int__s0__65a43453 86.9s 
+completed exp2_track2__duffing_driven__M06_phnn__s0__f01d7fee 93.9s 
+completed exp2_track2__duffing_driven__M10_int_v2__s0__d9865d0a 104.8s 
+completed exp2_track2__duffing_damped__M10_int__s0__9e7b93da 209.7s 
+completed exp2_track2__ho_conservative__M10_int__s0__f5aa9855 217.7s 
+completed exp2_track2__duffing_driven__M10_int__s0__d3fd5bc7 136.6s 
+{'completed': 15}

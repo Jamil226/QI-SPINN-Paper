@@ -1,0 +1,54 @@
+run:
+  precision: float64
+  device: cuda
+  suite: exp2_track1
+  seed: 0
+training:
+  n_col: 1000
+  n_stab: 1000
+  adam_iters: 10000
+  lr: 0.001
+  lbfgs_iters: 500
+  log_every: 100
+loss:
+  physics: 1.0
+  initial_condition: 10.0
+  energy: 0.0
+  stability: 0.0
+  stability_alpha: 0.0
+reference:
+  method: DOP853
+  rtol: 1.0e-10
+  atol: 1.0e-12
+evaluation:
+  dt: 0.002
+  stability_condition: energy_nonincreasing
+  viol_tol_rel: 1.0e-06
+model:
+  width: 64
+  depth: 4
+  activation: tanh
+  arch: direct_v1
+  features: identity
+  id: M01
+benchmark:
+  name: van_der_pol
+  kwargs:
+    mu: 1.0
+  x0:
+  - 0.5
+  - 0.0
+  train_window:
+  - 0.0
+  - 10.0
+  eval_windows:
+    interp:
+    - 0.0
+    - 10.0
+    extrap:
+    - 10.0
+    - 30.0
+  override:
+    evaluation:
+      stability_condition: none
+  tag: van_der_pol

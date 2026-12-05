@@ -1,0 +1,145 @@
+GPU verified: NVIDIA RTX 5000 Ada Generation
+120 runs -> <REPO_ROOT>/experiment2/results/raw/exp2_track2
+  exp2_track2__ho_conservative__M06_phnn__s0__394de5a4 width 45
+  exp2_track2__ho_conservative__M06_phnn__s1__3752c0c2 width 45
+  exp2_track2__ho_conservative__M06_phnn__s2__9f712471 width 45
+  exp2_track2__ho_conservative__M09_int__s0__2ed3bc92 width 48
+  exp2_track2__ho_conservative__M09_int__s1__30a132c8 width 48
+  exp2_track2__ho_conservative__M09_int__s2__ea30b50f width 48
+  exp2_track2__ho_conservative__C_fourier_int__s0__6008085b width 44
+  exp2_track2__ho_conservative__C_fourier_int__s1__5bc359ed width 44
+  exp2_track2__ho_conservative__C_fourier_int__s2__c3ec8f87 width 44
+  exp2_track2__ho_conservative__M10_int__s0__f5aa9855 width 43
+skipped_completed exp2_track2__ho_conservative__M06_phnn__s0__394de5a4 0.0s 
+skipped_completed exp2_track2__ho_conservative__M09_int__s0__2ed3bc92 0.0s 
+skipped_completed exp2_track2__ho_conservative__C_fourier_int__s0__6008085b 0.0s 
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+completed exp2_track2__ho_conservative__M09_int__s2__ea30b50f 59.4s 
+skipped_completed exp2_track2__ho_conservative__M10_int__s0__f5aa9855 0.0s 
+completed exp2_track2__ho_conservative__M09_int__s1__30a132c8 59.5s 
+completed exp2_track2__ho_conservative__C_fourier_int__s1__5bc359ed 62.3s 
+skipped_completed exp2_track2__ho_conservative__M10_int_v2__s0__f3acb9f9 0.0s 
+completed exp2_track2__ho_conservative__C_fourier_int__s2__c3ec8f87 62.4s 
+completed exp2_track2__ho_conservative__M06_phnn__s1__3752c0c2 69.9s 
+completed exp2_track2__ho_conservative__M06_phnn__s2__9f712471 71.5s 
+completed exp2_track2__ho_damped__M06_phnn__s0__8cf52fb4 58.5s 
+completed exp2_track2__ho_damped__M06_phnn__s1__99d10f13 57.9s 
+completed exp2_track2__ho_conservative__M10_int_v2__s1__1c8cfe87 80.4s 
+completed exp2_track2__ho_conservative__M10_int_v2__s2__55aaee9e 80.8s 
+completed exp2_track2__ho_damped__M09_int__s0__99e30c36 51.1s 
+completed exp2_track2__ho_damped__M09_int__s1__eb53c75d 43.0s 
+completed exp2_track2__ho_damped__M06_phnn__s2__98a3d905 58.4s 
+completed exp2_track2__ho_damped__M09_int__s2__a46ba1f7 44.5s 
+completed exp2_track2__ho_conservative__M10_int__s1__4542afdb 172.8s 
+completed exp2_track2__ho_conservative__M10_int__s2__0caf7093 172.8s 
+completed exp2_track2__ho_damped__C_fourier_int__s0__98fe9169 60.0s 
+completed exp2_track2__ho_damped__C_fourier_int__s1__8c0c11ea 56.3s 
+completed exp2_track2__ho_damped__C_fourier_int__s2__d49dcc8d 56.9s 
+completed exp2_track2__ho_damped__M10_int_v2__s1__3c19f30c 68.6s 
+skipped_completed exp2_track2__duffing_damped__M06_phnn__s0__cd20a38c 0.0s 
+completed exp2_track2__ho_damped__M10_int_v2__s0__1e2b438f 70.1s 
+completed exp2_track2__ho_damped__M10_int_v2__s2__befead64 68.5s 
+skipped_completed exp2_track2__duffing_damped__M09_int__s0__31bd24e2 0.0s 
+completed exp2_track2__ho_damped__M10_int__s0__e2973ddd 162.2s 
+completed exp2_track2__duffing_damped__M09_int__s1__49de7c09 42.9s 
+skipped_completed exp2_track2__duffing_damped__C_fourier_int__s0__2a60303d 0.0s 
+completed exp2_track2__duffing_damped__M06_phnn__s2__7ef1054a 50.8s 
+completed exp2_track2__duffing_damped__M06_phnn__s1__3a56fedc 53.5s 
+skipped_completed exp2_track2__duffing_damped__M10_int__s0__9e7b93da 0.0s 
+completed exp2_track2__ho_damped__M10_int__s1__d7dfb470 155.4s 
+completed exp2_track2__ho_damped__M10_int__s2__60a5b399 157.1s 
+skipped_completed exp2_track2__duffing_damped__M10_int_v2__s0__9164b1a8 0.0s 
+completed exp2_track2__duffing_damped__M09_int__s2__245224a1 54.4s 
+completed exp2_track2__duffing_damped__C_fourier_int__s1__59a727cb 54.6s 
+skipped_completed exp2_track2__duffing_driven__M06_phnn__s0__f01d7fee 0.0s 
+completed exp2_track2__duffing_damped__C_fourier_int__s2__59021d21 56.5s 
+completed exp2_track2__duffing_damped__M10_int_v2__s1__aeb535ab 72.4s 
+skipped_completed exp2_track2__duffing_driven__M09_int__s0__f81932c2 0.0s 
+completed exp2_track2__duffing_driven__M06_phnn__s1__67cb34da 65.6s 
+completed exp2_track2__duffing_damped__M10_int_v2__s2__7ee5dda6 73.2s 
+skipped_completed exp2_track2__duffing_driven__C_fourier_int__s0__65a43453 0.0s 
+completed exp2_track2__duffing_driven__M06_phnn__s2__b13d428d 64.2s 
+completed exp2_track2__duffing_driven__M09_int__s1__22ccddb5 60.3s 
+skipped_completed exp2_track2__duffing_driven__M10_int__s0__d3fd5bc7 0.0s 
+completed exp2_track2__duffing_damped__M10_int__s1__5cf1788c 165.3s 
+completed exp2_track2__duffing_driven__M09_int__s2__7265702b 54.9s 
+skipped_completed exp2_track2__duffing_driven__M10_int_v2__s0__d9865d0a 0.0s 
+completed exp2_track2__duffing_driven__C_fourier_int__s1__e1b09941 55.0s 
+completed exp2_track2__duffing_driven__C_fourier_int__s2__bb45b3c0 57.6s 
+completed exp2_track2__duffing_damped__M10_int__s2__b1d1e5db 173.1s 
+completed exp2_track2__van_der_pol__M06_phnn__s0__6a55f844 71.2s 
+completed exp2_track2__van_der_pol__M06_phnn__s1__f1d70e97 61.9s 
+completed exp2_track2__duffing_driven__M10_int_v2__s1__d1bdc48d 92.6s 
+completed exp2_track2__duffing_driven__M10_int_v2__s2__dab33174 93.9s 
+completed exp2_track2__van_der_pol__M09_int__s0__cebc765f 45.6s 
+completed exp2_track2__van_der_pol__M09_int__s1__287e7e89 45.5s 
+completed exp2_track2__van_der_pol__M06_phnn__s2__5a8ca983 61.2s 
+completed exp2_track2__van_der_pol__M09_int__s2__292e3c3f 46.7s 
+completed exp2_track2__duffing_driven__M10_int__s1__d36cf145 178.6s 
+completed exp2_track2__duffing_driven__M10_int__s2__a183fe0d 181.0s 
+completed exp2_track2__van_der_pol__C_fourier_int__s0__7b953432 52.7s 
+completed exp2_track2__van_der_pol__C_fourier_int__s1__1c425707 52.7s 
+completed exp2_track2__van_der_pol__C_fourier_int__s2__edc76bb4 53.8s 
+completed exp2_track2__van_der_pol__M10_int_v2__s0__b79e2757 69.6s 
+completed exp2_track2__van_der_pol__M10_int_v2__s1__af845a89 70.2s 
+completed exp2_track2__van_der_pol__M10_int_v2__s2__8486e1d4 71.1s 
+completed exp2_track2__van_der_pol__M10_int__s0__ce7a44ca 159.9s 
+completed exp2_track2__lotka_volterra__M06_phnn__s0__35308b1b 61.8s 
+completed exp2_track2__lotka_volterra__M06_phnn__s1__b5467c93 61.2s 
+completed exp2_track2__lotka_volterra__M06_phnn__s2__84558c27 60.9s 
+completed exp2_track2__van_der_pol__M10_int__s1__61c9a39b 161.2s 
+completed exp2_track2__van_der_pol__M10_int__s2__31d2f4d9 168.4s 
+completed exp2_track2__lotka_volterra__M09_int__s0__4a422a13 70.0s 
+completed exp2_track2__lotka_volterra__M09_int__s1__fc4f7776 57.4s 
+completed exp2_track2__lotka_volterra__M09_int__s2__bfe93d2a 57.7s 
+completed exp2_track2__lotka_volterra__C_fourier_int__s0__d4b36ab9 62.2s 
+completed exp2_track2__lotka_volterra__C_fourier_int__s1__00b87382 60.6s 
+completed exp2_track2__lotka_volterra__C_fourier_int__s2__01167edc 63.6s 
+completed exp2_track2__lotka_volterra__M10_int_v2__s0__6c6f7c83 81.0s 
+completed exp2_track2__lotka_volterra__M10_int_v2__s1__ef08ad2a 80.0s 
+completed exp2_track2__lotka_volterra__M10_int_v2__s2__c41cfd65 84.2s 
+completed exp2_track2__nonlinear_pendulum__M06_phnn__s0__f39ae513 66.6s 
+completed exp2_track2__nonlinear_pendulum__M06_phnn__s1__b9a8fd25 65.6s 
+completed exp2_track2__nonlinear_pendulum__M06_phnn__s2__2fe1d5a8 63.1s 
+completed exp2_track2__lotka_volterra__M10_int__s0__09bfe362 188.3s 
+completed exp2_track2__lotka_volterra__M10_int__s1__0977d78c 187.8s 
+completed exp2_track2__lotka_volterra__M10_int__s2__c02c8fd8 188.0s 
+completed exp2_track2__nonlinear_pendulum__M09_int__s1__5e91a076 71.5s 
+completed exp2_track2__nonlinear_pendulum__M09_int__s0__0bfff1f5 72.6s 
+completed exp2_track2__nonlinear_pendulum__M09_int__s2__7eb4198e 56.7s 
+completed exp2_track2__nonlinear_pendulum__C_fourier_int__s0__32e6f872 58.4s 
+completed exp2_track2__nonlinear_pendulum__C_fourier_int__s1__d5172cea 58.5s 
+completed exp2_track2__nonlinear_pendulum__C_fourier_int__s2__484bb814 59.6s 
+completed exp2_track2__nonlinear_pendulum__M10_int_v2__s0__9a9a922d 82.5s 
+completed exp2_track2__nonlinear_pendulum__M10_int_v2__s1__14cfbd79 78.9s 
+completed exp2_track2__nonlinear_pendulum__M10_int_v2__s2__3a9de1aa 81.1s 
+completed exp2_track2__double_pendulum__M06_phnn__s0__1e440413 53.0s 
+completed exp2_track2__double_pendulum__M06_phnn__s1__45220770 51.8s 
+completed exp2_track2__double_pendulum__M06_phnn__s2__dd6e8391 48.7s 
+completed exp2_track2__nonlinear_pendulum__M10_int__s0__9b37266d 187.5s 
+completed exp2_track2__nonlinear_pendulum__M10_int__s1__360889bb 186.8s 
+completed exp2_track2__nonlinear_pendulum__M10_int__s2__80375e4e 184.8s 
+completed exp2_track2__double_pendulum__M09_int__s0__9e047ab3 69.0s 
+completed exp2_track2__double_pendulum__M09_int__s1__4d43ab0a 70.1s 
+completed exp2_track2__double_pendulum__M09_int__s2__6e9a5c38 71.7s 
+completed exp2_track2__double_pendulum__C_fourier_int__s0__54377ea9 51.5s 
+completed exp2_track2__double_pendulum__C_fourier_int__s1__9f59eb54 51.6s 
+completed exp2_track2__double_pendulum__C_fourier_int__s2__37888ef8 53.7s 
+completed exp2_track2__double_pendulum__M10_int_v2__s0__c7f66ee3 72.2s 
+completed exp2_track2__double_pendulum__M10_int_v2__s1__680dbc36 73.0s 
+completed exp2_track2__double_pendulum__M10_int_v2__s2__86e0c248 72.2s 
+completed exp2_track2__double_pendulum__M10_int__s0__c15c7796 127.8s 
+completed exp2_track2__double_pendulum__M10_int__s1__15b7e728 125.5s 
+completed exp2_track2__double_pendulum__M10_int__s2__f327e0ce 123.2s 
+{'completed': 120}

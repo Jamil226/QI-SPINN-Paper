@@ -1,0 +1,12 @@
+# Verified GPU execution stack from results/environment.json (Python 3.12.3, CUDA 13.2):
+#   torch==2.15.0+cu132
+#   numpy==2.5.5
+#   scipy==1.18.1
+#
+# Minimum packages required to run verification and training scripts:
+numpy>=2.2.0
+pandas>=2.3.0
+scipy>=1.16.0
+PyYAML>=6.0
+matplotlib>=3.9.0
+torch>=2.5.0

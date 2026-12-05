@@ -1,0 +1,21 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Large binary artifacts excluded from GitHub (checkpoints & uncompressed TIFFs)
+results/raw/
+figures/*.tiff
+*.pt
+*.pth
+
+# Generated outputs kept local only (not pushed to GitHub)
+results/
+tables/

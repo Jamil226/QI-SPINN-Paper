@@ -1,0 +1,98 @@
+suite: exp2_track2
+track: 2
+out_root: experiment2/results/raw/exp2_track2
+seeds: [0, 1, 2]
+match_params_to: M09_int
+base:
+  run: {precision: float64, device: cuda, information_budget: physics_informed}
+  training: {n_col: 1024, adam_iters: 5000, lr: 2.0e-3, lbfgs_iters: 200, log_every: 100}
+  loss: {physics: 1.0, energy: 1.0}
+  reference: {method: DOP853, rtol: 1.0e-10, atol: 1.0e-12}
+  evaluation: {dt: 0.01, n_substeps: 2, stability_condition: none, viol_tol_rel: 1.0e-6}
+  model: {arch: structured, width: 48, depth: 3, learn_energy: false, dissipative: true, split_dissipation: false, driven: false}
+benchmarks:
+  ho_conservative:
+    name: harmonic_oscillator
+    kwargs: {omega: 2.0, gamma: 0.0}
+    x0: [1.0, 0.0]
+    unseen_x0: [0.6, 0.8]
+    state_domain: [-2.5, 2.5]
+    train_window: [0.0, 10.0]
+    eval_windows: {interp: [0.0, 10.0], extrap: [10.0, 30.0]}
+    model_override: {model: {dissipative: false}}
+    override: {evaluation: {integrator: midpoint, stability_condition: energy_nonincreasing}}
+  ho_damped:
+    name: harmonic_oscillator
+    kwargs: {omega: 2.0, gamma: 0.1}
+    x0: [1.0, 0.0]
+    unseen_x0: [0.6, 0.8]
+    state_domain: [-2.5, 2.5]
+    train_window: [0.0, 10.0]
+    eval_windows: {interp: [0.0, 10.0], extrap: [10.0, 30.0]}
+    override: {evaluation: {integrator: rk4, stability_condition: energy_nonincreasing}}
+  duffing_damped:
+    name: duffing
+    kwargs: {delta: 0.5, alpha: 1.0, beta: 1.0}
+    x0: [1.0, 0.0]
+    unseen_x0: [0.5, 0.5]
+    state_domain: [-2.0, 2.0]
+    train_window: [0.0, 10.0]
+    eval_windows: {interp: [0.0, 10.0], extrap: [10.0, 30.0]}
+    override: {evaluation: {integrator: rk4, stability_condition: energy_nonincreasing}}
+  duffing_driven:
+    name: duffing
+    kwargs: {delta: 0.3, alpha: -1.0, beta: 1.0, F: 0.5, w: 1.2}
+    x0: [1.0, 0.0]
+    unseen_x0: [0.5, -0.3]
+    state_domain: [-2.5, 2.5]
+    train_window: [0.0, 10.0]
+    eval_windows: {interp: [0.0, 10.0], extrap: [10.0, 30.0]}
+    model_override: {model: {driven: true}}
+    override: {evaluation: {integrator: rk4, stability_condition: none}}
+  van_der_pol:
+    name: van_der_pol
+    kwargs: {mu: 1.0}
+    x0: [0.5, 0.0]
+    unseen_x0: [2.5, 0.0]
+    state_domain: [-3.0, 3.0]
+    train_window: [0.0, 10.0]
+    eval_windows: {interp: [0.0, 10.0], extrap: [10.0, 30.0]}
+    model_override: {model: {split_dissipation: true}}
+    override: {evaluation: {integrator: rk4, stability_condition: none}}
+  lotka_volterra:
+    name: lotka_volterra
+    kwargs: {a: 1.0, b: 0.5, c: 0.75, d: 0.25}
+    x0: [2.0, 1.0]
+    unseen_x0: [1.5, 0.8]
+    state_domain: [0.2, 4.0]
+    train_window: [0.0, 10.0]
+    eval_windows: {interp: [0.0, 10.0], extrap: [10.0, 30.0]}
+    model_override: {model: {dissipative: false}}
+    override: {evaluation: {integrator: midpoint, stability_condition: energy_nonincreasing}}
+  nonlinear_pendulum:
+    name: nonlinear_pendulum
+    kwargs: {g: 9.81, l: 1.0, m: 1.0}
+    x0: [1.0, 0.0]
+    unseen_x0: [2.0, 0.0]
+    state_domain: [-3.14, 3.14]
+    train_window: [0.0, 10.0]
+    eval_windows: {interp: [0.0, 10.0], extrap: [10.0, 30.0]}
+    model_override: {model: {dissipative: false}}
+    override: {evaluation: {integrator: midpoint, stability_condition: energy_nonincreasing}}
+  double_pendulum:
+    name: double_pendulum
+    kwargs: {m1: 1.0, m2: 1.0, l1: 1.0, l2: 1.0, g: 9.81}
+    x0: [0.4, -0.3, 0.2, -0.1]
+    unseen_x0: [0.25, 0.2, -0.15, 0.1]
+    state_domain: [-1.0, 1.0]
+    train_window: [0.0, 5.0]
+    eval_windows: {interp: [0.0, 5.0], extrap: [5.0, 10.0]}
+    model_override: {model: {dissipative: false}}
+    override: {evaluation: {dt: 0.01, n_substeps: 2, integrator: midpoint, stability_condition: energy_nonincreasing}}
+models:
+  M06_phnn:      {arch: structured, features: identity, learn_energy: true}
+  M09_int:       {arch: structured, features: identity}
+  C_fourier_int: {arch: structured, features: fourier_trainable, feature_kw: {n_freq: 8}}
+  M10_int:       {arch: structured, features: qi, feature_kw: {n_quantum: 8}}
+  M10_int_v2:    {arch: structured_v2, features: qi_v2, feature_kw: {n_quantum: 8, lam_min: 0.5, lam_max: 12.0, residual_gate: 0.5}}
+

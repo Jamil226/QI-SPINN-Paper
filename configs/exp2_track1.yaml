@@ -1,0 +1,74 @@
+suite: exp2_track1
+out_root: experiment2/results/raw/exp2_track1
+seeds: [0, 1, 2]
+match_params_to: M01
+base:
+  run: {precision: float64, device: cuda}
+  training: {n_col: 1000, n_stab: 1000, adam_iters: 10000, lr: 1.0e-3, lbfgs_iters: 500, log_every: 100}
+  loss: {physics: 1.0, initial_condition: 10.0, energy: 0.0, stability: 0.0, stability_alpha: 0.0}
+  reference: {method: DOP853, rtol: 1.0e-10, atol: 1.0e-12}
+  evaluation: {dt: 0.002, stability_condition: energy_nonincreasing, viol_tol_rel: 1.0e-6}
+  model: {width: 64, depth: 4, activation: tanh}
+benchmarks:
+  ho_conservative:
+    name: harmonic_oscillator
+    kwargs: {omega: 2.0, gamma: 0.0}
+    x0: [1.0, 0.0]
+    train_window: [0.0, 10.0]
+    eval_windows: {interp: [0.0, 10.0], extrap: [10.0, 30.0]}
+  ho_damped:
+    name: harmonic_oscillator
+    kwargs: {omega: 2.0, gamma: 0.1}
+    x0: [1.0, 0.0]
+    train_window: [0.0, 10.0]
+    eval_windows: {interp: [0.0, 10.0], extrap: [10.0, 30.0]}
+  ho_heavily_damped:
+    name: harmonic_oscillator
+    kwargs: {omega: 4.0, gamma: 0.5}
+    x0: [1.0, 0.0]
+    train_window: [0.0, 10.0]
+    eval_windows: {interp: [0.0, 10.0], extrap: [10.0, 30.0]}
+  duffing_damped:
+    name: duffing
+    kwargs: {delta: 0.5, alpha: 1.0, beta: 1.0}
+    x0: [1.0, 0.0]
+    train_window: [0.0, 10.0]
+    eval_windows: {interp: [0.0, 10.0], extrap: [10.0, 30.0]}
+  van_der_pol:
+    name: van_der_pol
+    kwargs: {mu: 1.0}
+    x0: [0.5, 0.0]
+    train_window: [0.0, 10.0]
+    eval_windows: {interp: [0.0, 10.0], extrap: [10.0, 30.0]}
+    override: {evaluation: {stability_condition: none}}
+  lotka_volterra:
+    name: lotka_volterra
+    kwargs: {a: 1.0, b: 0.5, c: 0.75, d: 0.25}
+    x0: [2.0, 1.0]
+    train_window: [0.0, 10.0]
+    eval_windows: {interp: [0.0, 10.0], extrap: [10.0, 30.0]}
+    model_override: {model: {positive_output: true}}
+  nonlinear_pendulum:
+    name: nonlinear_pendulum
+    kwargs: {g: 9.81, l: 1.0, m: 1.0}
+    x0: [1.0, 0.0]
+    train_window: [0.0, 10.0]
+    eval_windows: {interp: [0.0, 10.0], extrap: [10.0, 30.0]}
+  double_pendulum:
+    name: double_pendulum
+    kwargs: {m1: 1.0, m2: 1.0, l1: 1.0, l2: 1.0, g: 9.81}
+    x0: [0.4, -0.3, 0.2, -0.1]
+    train_window: [0.0, 5.0]
+    eval_windows: {interp: [0.0, 5.0], extrap: [5.0, 10.0]}
+  smib_legacy:
+    name: smib
+    kwargs: {M: 0.1, D: 0.15, P_m: 0.8, P_pre: 1.2, P_fault: 1.2, P_post: 1.2}
+    x0: [1.0, 0.5]
+    train_window: [0.0, 5.0]
+    eval_windows: {interp: [0.0, 5.0], extrap: [5.0, 10.0]}
+models:
+  M01:       {arch: direct_v1, features: identity}
+  M03:       {arch: direct_v1, features: fourier_fixed, feature_kw: {n_freq: 8}}
+  C_fourier: {arch: direct_v1, features: fourier_trainable, feature_kw: {n_freq: 8}, override: {loss: {energy: 0.1}}}
+  M10:       {arch: direct_v1, features: qi, feature_kw: {n_quantum: 8}, override: {loss: {energy: 1.0}}}
+  M10_v2:    {arch: direct_v2, features: qi_v2, feature_kw: {n_quantum: 12, lam_min: 0.5, lam_max: 25.0}, override: {loss: {energy: 0.1}}}

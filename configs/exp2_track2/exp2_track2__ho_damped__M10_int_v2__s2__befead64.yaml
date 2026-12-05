@@ -1,0 +1,68 @@
+run:
+  precision: float64
+  device: cuda
+  information_budget: physics_informed
+  suite: exp2_track2
+  seed: 2
+training:
+  n_col: 1024
+  adam_iters: 5000
+  lr: 0.002
+  lbfgs_iters: 200
+  log_every: 100
+loss:
+  physics: 1.0
+  energy: 1.0
+reference:
+  method: DOP853
+  rtol: 1.0e-10
+  atol: 1.0e-12
+evaluation:
+  dt: 0.01
+  n_substeps: 2
+  stability_condition: none
+  viol_tol_rel: 1.0e-06
+model:
+  arch: structured_v2
+  width: 44
+  depth: 3
+  learn_energy: false
+  dissipative: true
+  split_dissipation: false
+  driven: false
+  features: qi_v2
+  feature_kw:
+    n_quantum: 8
+    lam_min: 0.5
+    lam_max: 12.0
+    residual_gate: 0.5
+  id: M10_int_v2
+benchmark:
+  name: harmonic_oscillator
+  kwargs:
+    omega: 2.0
+    gamma: 0.1
+  x0:
+  - 1.0
+  - 0.0
+  unseen_x0:
+  - 0.6
+  - 0.8
+  state_domain:
+  - -2.5
+  - 2.5
+  train_window:
+  - 0.0
+  - 10.0
+  eval_windows:
+    interp:
+    - 0.0
+    - 10.0
+    extrap:
+    - 10.0
+    - 30.0
+  override:
+    evaluation:
+      integrator: rk4
+      stability_condition: energy_nonincreasing
+  tag: ho_damped
